@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T01:49:48Z",
+  "fetched_at": "2026-12-01T09:16:18Z",
   "generator": "miaoTv/scripts/aggregate_sources.py",
   "upstreams": [
     {
@@ -48,7 +48,7 @@
       "channels": 2908
     },
     "cctv.m3u": {
-      "channels": 818
+      "channels": 820
     }
   },
   "dropped": {
