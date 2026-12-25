@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T23:56:53Z",
+  "fetched_at": "2026-12-25T23:44:18Z",
   "generator": "miaoTv/scripts/aggregate_sources.py",
   "upstreams": [
     {
@@ -19,8 +19,8 @@
       "http_status": 200,
       "ok": true,
       "error": null,
-      "channels_parsed": 130,
-      "channels_kept": 130
+      "channels_parsed": 153,
+      "channels_kept": 153
     },
     {
       "id": "best-fan-cn-all",
@@ -29,8 +29,8 @@
       "http_status": 200,
       "ok": true,
       "error": null,
-      "channels_parsed": 382,
-      "channels_kept": 382
+      "channels_parsed": 411,
+      "channels_kept": 411
     },
     {
       "id": "ccsh-live-lite",
@@ -39,20 +39,20 @@
       "http_status": 200,
       "ok": true,
       "error": null,
-      "channels_parsed": 2504,
-      "channels_kept": 2503
+      "channels_parsed": 2576,
+      "channels_kept": 2575
     }
   ],
   "outputs": {
     "cn.m3u": {
-      "channels": 2931
+      "channels": 3028
     },
     "cctv.m3u": {
-      "channels": 816
+      "channels": 849
     }
   },
   "dropped": {
-    "duplicates": 249,
+    "duplicates": 276,
     "nsfw_or_meta": 1
   }
 }
