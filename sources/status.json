@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T23:25:33Z",
+  "fetched_at": "2026-12-27T23:31:13Z",
   "generator": "miaoTv/scripts/aggregate_sources.py",
   "upstreams": [
     {
@@ -39,16 +39,16 @@
       "http_status": 200,
       "ok": true,
       "error": null,
-      "channels_parsed": 2581,
-      "channels_kept": 2580
+      "channels_parsed": 2576,
+      "channels_kept": 2575
     }
   ],
   "outputs": {
     "cn.m3u": {
-      "channels": 2997
+      "channels": 2992
     },
     "cctv.m3u": {
-      "channels": 811
+      "channels": 810
     }
   },
   "dropped": {
